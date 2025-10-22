@@ -1,0 +1,44 @@
+@charset "utf-8";
+/* CSS Document */
+.container{
+	width:1000px;
+	margin:0 auto;
+	background-color: #2e4e6f;
+}
+
+header{
+	width:100%;
+	text-align: center;
+}
+
+.flex-container{
+	display:flex;
+	background-color:#95b31d;
+	flex-direction: row;
+	align-items: stretch;
+	height:150px;
+}
+
+.flex-container div{
+	background-color: #541313;
+	 flex-grow:4;
+}
+
+.flex-container .flex-nav{
+	flex-grow:1;
+	flex-direction: column;
+}
+
+footer{
+	width:100%;
+	text-align: center;
+}
+
+
+@media (max-width: 800px) {
+  .flex-container {
+    flex-direction: column;
+	}
+	header{background-color: rgb(8, 88, 56);}
+
+}

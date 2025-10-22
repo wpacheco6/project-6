@@ -1,10 +1,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style>
+<style medi="screen">
+ * {
+    box-sizing: border-box;}
+
+.container{
+    width: 100px;
+    margin: 0 auto;
+}
 .flex-container{
     display: flex;
-    flex-wrap: wrap;
+    flex-flow: row wrap;
+    align-items: stretch;
     background-color: forestgreen;
 }
 .flex-container > div {
@@ -14,7 +22,26 @@
     text-align: center;
     line-height: 75px;
     font-size: 25px;
+    padding: 0 10px 0 10px;
 }
+header{
+    width: 100%;
+    height: 30px;
+    background-color: rgb(249, 210, 55);
+}
+footer{
+    width: 100%;
+    height: 50px;
+    background-color: blueviolet;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    margin: 10px 0 10px 0;
+    padding-top: 10px;
+    background-color: dodgerblue;
+}
+
 </style>
 </head>
 <body>
@@ -23,8 +50,6 @@
     <div>2</div>
     <div>3</div>
     <div>4</div>
-    <div>5</div>
-    <div>6</div>
 </div>
 </body>
 </html>
